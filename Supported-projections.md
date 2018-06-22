@@ -27,10 +27,10 @@ The Albers projection is most commonly used to project the United States of Amer
 ## Pseudo-Plate Carré
 * Description   
 SharpMap's default projection for Longitude/Latitude data uses the Pseudo Plate Carré. Longitude and Latitude are projected directly to image-space by only applying a scale:
-[Image](resources/pseudoPlateCarree.gif)
+[[resources/pseudoPlateCarree.gif|Image]]
 
 # Illustrations
 ### Mercator
-[Image](resources/mercator.gif)
+[[resources/mercator.gif|Image]]
 ### Lambert and Albers compared
-[Image](resources/lambert_albers.gif)
+[[resources/lambert_albers.gif|Image]]
