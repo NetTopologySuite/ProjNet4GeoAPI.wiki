@@ -3,7 +3,7 @@ It also requires you to know all the parameters for the coordinate system, but o
 
 To create a coordinate system, you first need to create a Coordinate System factory:
 ```C#
-GepAPI.CoordinateSystem.ICoordinateSystemFactory cFac =    
+GeoAPI.CoordinateSystem.ICoordinateSystemFactory cFac =    
     new ProjNet.CoordinateSystems.CoordinateSystemFactory();
 ```
 ## Creating a geographic coordinate system
